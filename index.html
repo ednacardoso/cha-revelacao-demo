@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chá Revelação da Ana e do Rafael | Menino ou menina?</title>
+  <meta name="description" content="Acompanhe a espera, deixe seu palpite e descubra com a gente: menino ou menina?">
+  <!-- Protótipo: remova a linha abaixo quando o site for ao ar -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fff6ee">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Chá Revelação da Ana e do Rafael">
+  <meta property="og:description" content="Menino ou menina? Role a página e descubra.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Balões do fundo (parallax em assets/js/main.js) -->
+<div class="ceu" aria-hidden="true">
+  <span class="balao" data-vel=".18" style="--x:6%;--y:18%;--cor:var(--rosa);--t:1.1"></span>
+  <span class="balao" data-vel=".32" style="--x:88%;--y:12%;--cor:var(--azul);--t:.8"></span>
+  <span class="balao" data-vel=".12" style="--x:78%;--y:62%;--cor:var(--ouro);--t:.65"></span>
+  <span class="balao" data-vel=".26" style="--x:14%;--y:74%;--cor:var(--azul);--t:.9"></span>
+  <span class="balao" data-vel=".4"  style="--x:46%;--y:94%;--cor:var(--rosa);--t:.7"></span>
+  <span class="balao" data-vel=".2"  style="--x:62%;--y:36%;--cor:var(--lilas);--t:.55"></span>
+  <span class="balao" data-vel=".34" style="--x:30%;--y:46%;--cor:var(--ouro);--t:.5"></span>
+  <span class="balao" data-vel=".15" style="--x:94%;--y:84%;--cor:var(--rosa);--t:.85"></span>
+</div>
+
+<!-- Confete da revelação -->
+<canvas id="confete" aria-hidden="true"></canvas>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Ana e Rafael, início">A<span aria-hidden="true">♥</span>R</a>
+    <nav aria-label="Principal">
+      <a href="#espera">A espera</a>
+      <a href="#palpite">Palpite</a>
+      <a href="#dia">O dia</a>
+      <a href="#revelacao" class="nav-destaque">Revelação</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <p class="selo">Chá Revelação · Ana &amp; Rafael</p>
+      <h1><span class="h-menino">Menino</span> <em>ou</em> <span class="h-menina">menina?</span></h1>
+      <p class="hero-txt">Estamos contando as semanas. Role a página para acompanhar a barriga crescer e, no fim, descobrir junto com a gente.</p>
+      <div class="acoes">
+        <a class="btn" href="#espera">Começar a espera</a>
+        <a class="btn btn-sec" href="#dia">Data e local</a>
+      </div>
+    </div>
+    <a class="rolar" href="#espera" aria-label="Rolar para a espera"><span></span></a>
+  </section>
+
+  <!-- A barriga cresce conforme a rolagem desta seção -->
+  <section class="espera" id="espera" aria-label="A espera, semana a semana">
+    <div class="palco">
+      <div class="figura">
+        <svg id="gravida" viewBox="0 0 300 620" role="img" aria-label="Ilustração de uma mulher grávida. A barriga cresce conforme você rola a página."></svg>
+        <div class="semana" aria-hidden="true">
+          <span class="semana-n">6</span>
+          <small>semanas</small>
+        </div>
+      </div>
+      <div class="barra" aria-hidden="true"><span></span></div>
+    </div>
+
+    <div class="etapas">
+      <article class="etapa">
+        <div class="cartao">
+          <p class="etapa-sem">Semana 6</p>
+          <h2>Deu positivo!</h2>
+          <p>Dois risquinhos e muita emoção. Do tamanho de uma lentilha, já mudou a nossa vida inteira.</p>
+        </div>
+      </article>
+      <article class="etapa">
+        <div class="cartao">
+          <p class="etapa-sem">Semana 12</p>
+          <h2>O primeiro ultrassom</h2>
+          <p>Ouvimos o coração pela primeira vez. Tamanho de um limão e um batimento que parece um cavalinho galopando.</p>
+        </div>
+      </article>
+      <article class="etapa">
+        <div class="cartao">
+          <p class="etapa-sem">Semana 20</p>
+          <h2>Mexeu!</h2>
+          <p>Primeiro um friozinho, depois um chute de verdade. Do tamanho de uma banana e já dando opinião.</p>
+        </div>
+      </article>
+      <article class="etapa">
+        <div class="cartao">
+          <p class="etapa-sem">Semana 28</p>
+          <h2>Já conhece a nossa voz</h2>
+          <p>Conversamos com a barriga todo dia. Do tamanho de uma berinjela, responde com cambalhotas.</p>
+        </div>
+      </article>
+      <article class="etapa">
+        <div class="cartao">
+          <p class="etapa-sem">Semana 38</p>
+          <h2>Falta pouquinho</h2>
+          <p>O quarto está pronto e a malinha também. Só falta descobrir uma coisa, e você vai descobrir com a gente.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="palpite" id="palpite">
+    <div class="wrap">
+      <p class="selo">Antes de cortar o bolo</p>
+      <h2>Qual é o seu palpite?</h2>
+      <p class="sub">Escolha um lado. No fim da página, a gente conta se você acertou.</p>
+
+      <div class="votos" role="group" aria-label="Seu palpite">
+        <button class="voto voto-menina" type="button" data-voto="menina" aria-pressed="false">
+          <span class="voto-ico" aria-hidden="true">🎀</span> Menina
+        </button>
+        <button class="voto voto-menino" type="button" data-voto="menino" aria-pressed="false">
+          <span class="voto-ico" aria-hidden="true">⚓</span> Menino
+        </button>
+      </div>
+      <p class="voto-msg" aria-live="polite"></p>
+
+      <div class="simpatias">
+        <article>
+          <h3>Formato da barriga</h3>
+          <p>Dizem que barriga pontuda é menino e redonda é menina. A da Ana? Cada um vê de um jeito.</p>
+        </article>
+        <article>
+          <h3>Teste da aliança</h3>
+          <p>A aliança no fio balançou em círculos. Ou foi em linha reta? A família ainda discute.</p>
+        </article>
+        <article>
+          <h3>Desejos</h3>
+          <p>Doce é menina, salgado é menino. Ela quis brigadeiro com batata frita.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dia" id="dia">
+    <div class="wrap">
+      <p class="selo">Você é nosso convidado</p>
+      <h2>O grande dia</h2>
+
+      <div class="relogio" aria-label="Tempo até a festa">
+        <div><strong data-r="d">0</strong><small>dias</small></div>
+        <div><strong data-r="h">0</strong><small>horas</small></div>
+        <div><strong data-r="m">0</strong><small>min</small></div>
+        <div><strong data-r="s">0</strong><small>seg</small></div>
+      </div>
+
+      <div class="infos">
+        <article>
+          <h3>Quando</h3>
+          <p>Sábado, 13 de março de 2027<br>a partir das 16h</p>
+        </article>
+        <article>
+          <h3>Onde</h3>
+          <p>Espaço Jardim das Flores<br>Rua das Acácias, 120</p>
+        </article>
+        <article>
+          <h3>O que levar</h3>
+          <p>Um pacote de fraldas: tamanho P se o seu palpite for menina, M se for menino.</p>
+        </article>
+      </div>
+
+      <a class="btn" id="confirmar" href="#" target="_blank" rel="noopener">Confirmar presença no WhatsApp</a>
+    </div>
+  </section>
+
+  <section class="revelacao" id="revelacao" aria-labelledby="rev-titulo">
+    <div class="wrap">
+      <div class="rev-inicio">
+        <p class="selo">É agora</p>
+        <h2 id="rev-titulo">Chegou a hora</h2>
+        <p class="sub">Prepare o coração…</p>
+      </div>
+
+      <div class="contagem" aria-live="assertive">
+        <svg class="anel" viewBox="0 0 120 120" aria-hidden="true">
+          <circle cx="60" cy="60" r="54"/>
+          <circle class="anel-p" cx="60" cy="60" r="54"/>
+        </svg>
+        <span class="num"></span>
+      </div>
+
+      <div class="bolo-area" hidden>
+        <button class="bolo-btn" type="button" aria-label="Cortar o bolo e revelar se é menino ou menina">
+          <svg id="bolo" viewBox="0 0 320 320" aria-hidden="true">
+            <defs>
+              <clipPath id="corte-esq"><rect x="0" y="0" width="160" height="320"/></clipPath>
+              <clipPath id="corte-dir"><rect x="160" y="0" width="160" height="320"/></clipPath>
+              <g id="bolo-desenho">
+                <!-- andar de baixo -->
+                <rect x="50" y="190" width="220" height="90" rx="14" fill="#fbe9d7"/>
+                <rect x="50" y="250" width="220" height="30" rx="12" fill="#f5dcc4"/>
+                <ellipse cx="160" cy="190" rx="110" ry="16" fill="#fffaf4"/>
+                <path d="M50,190 v14 q10,10 20,0 v6 q10,12 20,0 v-4 q12,14 24,0 v8 q10,10 20,0 v-6 q12,12 24,0 v4 q10,12 22,0 v-6 q10,10 22,0 v8 q10,10 20,0 v-6 q8,10 18,0 V190 z" fill="#fffaf4"/>
+                <g class="confeitos">
+                  <circle cx="72" cy="240" r="5" fill="#f6a5c0"/>
+                  <circle cx="100" cy="236" r="5" fill="#9fd3ee"/>
+                  <circle cx="128" cy="240" r="5" fill="#e9b949"/>
+                  <circle cx="156" cy="236" r="5" fill="#f6a5c0"/>
+                  <circle cx="184" cy="240" r="5" fill="#9fd3ee"/>
+                  <circle cx="212" cy="236" r="5" fill="#e9b949"/>
+                  <circle cx="240" cy="240" r="5" fill="#f6a5c0"/>
+                </g>
+                <!-- andar de cima -->
+                <rect x="90" y="120" width="140" height="78" rx="12" fill="#fbe9d7"/>
+                <rect x="90" y="176" width="140" height="10" fill="#e9b949"/>
+                <ellipse cx="160" cy="120" rx="70" ry="11" fill="#fffaf4"/>
+                <path d="M90,120 v12 q9,10 18,0 v6 q9,10 18,0 v-4 q10,12 20,0 v8 q9,9 18,0 v-6 q10,10 20,0 v4 q9,10 18,0 v-6 q9,9 18,0 v6 q5,6 10,0 V120 z" fill="#fffaf4"/>
+                <text x="160" y="168" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="26" fill="#c79a3a">?</text>
+              </g>
+            </defs>
+
+            <ellipse cx="160" cy="288" rx="150" ry="20" fill="#e6d6c4"/>
+            <ellipse cx="160" cy="282" rx="140" ry="15" fill="#ffffff"/>
+
+            <!-- miolo: só aparece quando o bolo abre -->
+            <g class="miolo">
+              <rect class="massa" x="60" y="196" width="200" height="82" rx="6"/>
+              <rect x="60" y="218" width="200" height="8" fill="#fffaf4"/>
+              <rect x="60" y="246" width="200" height="8" fill="#fffaf4"/>
+              <rect class="massa" x="100" y="126" width="120" height="68" rx="6"/>
+              <rect x="100" y="152" width="120" height="7" fill="#fffaf4"/>
+            </g>
+
+            <g class="metade metade-esq"><use href="#bolo-desenho" clip-path="url(#corte-esq)"/></g>
+            <g class="metade metade-dir"><use href="#bolo-desenho" clip-path="url(#corte-dir)"/></g>
+
+            <g class="velas">
+              <g transform="translate(128 0)">
+                <rect x="-4" y="86" width="8" height="34" rx="3" fill="#9fd3ee"/>
+                <path d="M-4,92 l8,-4 M-4,102 l8,-4 M-4,112 l8,-4" stroke="#fff" stroke-width="2"/>
+                <path class="chama" d="M0,64 C7,74 7,82 0,86 C-7,82 -7,74 0,64Z" fill="#ffb44a"/>
+              </g>
+              <g transform="translate(160 -4)">
+                <rect x="-4" y="86" width="8" height="34" rx="3" fill="#e9b949"/>
+                <path d="M-4,92 l8,-4 M-4,102 l8,-4 M-4,112 l8,-4" stroke="#fff" stroke-width="2"/>
+                <path class="chama" d="M0,64 C7,74 7,82 0,86 C-7,82 -7,74 0,64Z" fill="#ffb44a"/>
+              </g>
+              <g transform="translate(192 0)">
+                <rect x="-4" y="86" width="8" height="34" rx="3" fill="#f6a5c0"/>
+                <path d="M-4,92 l8,-4 M-4,102 l8,-4 M-4,112 l8,-4" stroke="#fff" stroke-width="2"/>
+                <path class="chama" d="M0,64 C7,74 7,82 0,86 C-7,82 -7,74 0,64Z" fill="#ffb44a"/>
+              </g>
+            </g>
+          </svg>
+        </button>
+        <p class="dica">Toque no bolo para cortar</p>
+      </div>
+
+      <div class="resultado" hidden>
+        <p class="res-pre">Ana e Rafael vão ter uma</p>
+        <h2 class="res-titulo">Menina!</h2>
+        <p class="res-nome">Bem-vinda, Catarina</p>
+        <p class="res-acerto"></p>
+        <button class="btn btn-sec" type="button" id="de-novo">Ver de novo</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <p>Feito com amor para a família que está crescendo.</p>
+    <p class="mini">Ana &amp; Rafael · 2027</p>
+  </div>
+</footer>
+
+<script src="assets/js/gravida.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
